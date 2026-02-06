@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="bgMusic" autoplay loop>
+
+    <source src="Korean_Happy_Birthday_-_Senil_chuka_hamnida_(mp3.pm).mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <header>
+    <h1>🎉 Happy Birthday! 🎂</h1>
+    <p>Wishing you a day filled with love, joy, and smiles 💖</p>
+  </header>
+
+  <div class="message-box">
+    <h2>💝 Special Message</h2>
+    <p>
+      Happy Birthday! May your life be filled with happiness, success, and beautiful memories.
+      You are loved more than words can say. Enjoy your special day! 🎈🎁
+    </p>
+    <button onclick="toggleMusic()">Play / Pause Music 🎵</button>
+  </div>
+
+  <section class="gallery">
+
+    <img src="one.jpg" alt="Birthday 1">
+    <img src="two.jpg" alt="Birthday 2">
+    <img src="three.jpg" alt="Birthday 3">
+    <img src="four.jpg" alt="Birthday 4">
+    <img src="five.jpg" alt="Birthday 5">
+    <img src="six.jpg" alt="Birthday 6">
+  </section>
+
+  <footer>
+    Made with ❤️ for a special birthday ✨
+  </footer>
+
+  <script>
+    const music = document.getElementById('bgMusic');
+    function toggleMusic(){
+      if(music.paused){
+        music.play();
+      }else{
+        music.pause();
+      }
+    }
+  </script>
+
+</body>
+</html>
